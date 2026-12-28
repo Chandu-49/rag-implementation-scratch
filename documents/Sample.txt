@@ -1,0 +1,101 @@
+# International Cricket Players – Profiles and Career Statistics
+
+**Dataset:** International Men's Cricket  
+**Formats:** Test, One Day International (ODI), Twenty20 International (T20I)  
+**Statistics reference:** Figures compiled from player statistics pages accessed on December 13, 2026. Career figures can change as players participate in more matches. Some sources may differ in their update dates and counting methods.
+
+## 1. Virat Kohli – India
+
+Virat Kohli is an Indian international cricketer born on November 5, 1988, in Delhi, India. He is a right-handed batter known for his aggressive batting, consistency and excellent chasing ability. He is popularly known as King Kohli.
+
+Kohli made his ODI debut in 2008, Test debut in 2011 and T20I debut in 2010. He has represented India in all three international formats.
+
+### Career batting statistics
+
+| Statistic | Test | ODI | T20I |
+|---|---:|---:|---:|
+| Matches | 123 | 322 | 125 |
+| Runs | 9,230 | 15,195 | 4,188 |
+| Batting Average | 46.85 | 58.22 | 48.70 |
+| Highest Score | 254* | 183 | 122* |
+| Centuries | 30 | 55 | 1 |
+| Half-centuries | 31 | 80 | 38 |
+
+Kohli has scored 86 international centuries across all three formats. His 55 ODI centuries make him one of the most successful ODI batters in cricket history. He retired from T20I cricket in 2024 and Test cricket in 2025.
+
+## 2. Steve Smith – Australia
+
+Steve Smith is an Australian international cricketer born on June 2, 1989, in Sydney, Australia. He is known for his unusual batting technique, exceptional concentration and outstanding Test cricket performances.
+
+Smith made his international debut in 2010 and has represented Australia in Test, ODI and T20I cricket. He has also captained the Australian cricket team.
+
+### Career batting statistics
+
+| Statistic | Test | ODI | T20I |
+|---|---:|---:|---:|
+| Matches | 127 | 167 | 66 |
+| Runs | 11,003 | 5,668 | 1,090 |
+| Batting Average | 55.29 | 42.94 | 25.35 |
+| Highest Score | 239 | 164 | 90 |
+| Centuries | 37 | 12 | 0 |
+| Half-centuries | 45 | 34 | 5 |
+
+Smith is particularly successful in Test cricket. His Test batting average is 55.29, and he has scored 37 Test centuries. He is considered one of the finest Test batters of his generation.
+
+## 3. Joe Root – England
+
+Joe Root is an English international cricketer born on December 30, 1990, in Sheffield, England. He is known for his elegant batting technique, consistency and ability to play spin bowling effectively.
+
+Root made his Test debut in 2012 and has represented England in all three international formats. He has also served as captain of the England Test cricket team.
+
+### Career batting statistics
+
+| Statistic | Test | ODI | T20I |
+|---|---:|---:|---:|
+| Matches | 169 | 196 | 31 |
+| Runs | 14,278 | 7,853 | 881 |
+| Batting Average | 50.45 | 49.70 | 36.71 |
+| Highest Score | 262 | 166* | 90* |
+| Centuries | 41 | 19 | 0 |
+| Half-centuries | 69 | 49 | 5 |
+
+Root has scored more than 14,000 Test runs and 41 Test centuries in the statistics snapshot used here. He is known for his consistency and ability to perform in challenging batting conditions.
+
+## 4. Kane Williamson – New Zealand
+
+Kane Williamson is a New Zealand international cricketer born on August 8, 1990, in Tauranga, New Zealand. He is known for his calm personality, technically sound batting and leadership qualities.
+
+Williamson made his international debut in 2010 and has represented New Zealand in all three international formats. He captained New Zealand to victory in the inaugural ICC World Test Championship final in 2021.
+
+### Career batting statistics
+
+| Statistic | Test | ODI | T20I |
+|---|---:|---:|---:|
+| Matches | 108 | 175 | 93 |
+| Runs | 9,461 | 7,256 | 2,575 |
+| Batting Average | 54.0 | 47.5 | 28.0 |
+| Centuries | 33 | 13 | 0 |
+| Half-centuries | 36 | 52 | 18 |
+
+Williamson is particularly successful in Test cricket, where his batting average is approximately 54. He retired from T20I cricket in November 2025.
+
+## 5. Player Comparison
+
+The following comparison uses the Test statistics in this dataset.
+
+| Player | Test Runs | Test Average | Test Centuries |
+|---|---:|---:|---:|
+| Virat Kohli | 9,230 | 46.85 | 30 |
+| Steve Smith | 11,003 | 55.29 | 37 |
+| Joe Root | 14,278 | 50.45 | 41 |
+| Kane Williamson | 9,461 | 54.0 | 33 |
+
+### Important observations
+
+- Joe Root has the highest number of Test runs in this dataset.
+- Joe Root has the most Test centuries among these four players.
+- Steve Smith has the highest Test batting average in this dataset.
+- Virat Kohli has the most ODI centuries among these four players.
+- Kane Williamson has a Test batting average of approximately 54.
+
+**End of Document**
